@@ -2,7 +2,7 @@
 
 Trang web tĩnh từ màn Figma 688:33864: tìm phim, 24 thẻ phim trong 6 nhóm, hai banner đầu trang, sáu banner xen kẽ và hai cột tài trợ. Tất cả hình ảnh được lưu trong thư mục assets.
 
-Xem công khai: https://bizzy2310.github.io/Web_phim/
+Xem công khai: https://bizzy2310.github.io/Web_phim_V18/
 
 Mở index.html trực tiếp, hoặc chạy node serve.cjs rồi mở http://127.0.0.1:4173/. Không cần cài thư viện hay build.
 
