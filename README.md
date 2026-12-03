@@ -1,11 +1,16 @@
-# Rạp Đêm
+# Rạp Đêm — bản giao diện so sánh
 
-Trang web tĩnh từ màn Figma 688:33864: tìm phim, 24 thẻ phim trong 6 nhóm, hai banner đầu trang, sáu banner xen kẽ và hai cột tài trợ. Tất cả hình ảnh được lưu trong thư mục assets.
+Website riêng để đối chiếu bộ mẫu đen–vàng với thiết kế của chủ dự án.
 
-Xem công khai: https://bizzy2310.github.io/Web_phim_V18/
+- Trang chủ: `#home`
+- Trang xem phim: `#watch?id=sai-gon-0000`
+- Dialog tài trợ: `#sponsor`
+- Responsive desktop, tablet và điện thoại; có tìm kiếm, bộ lọc, chọn tập, lưu phim trên trình duyệt.
+- Phim mẫu và thông tin tài trợ phục vụ minh họa giao diện; chưa kết nối nguồn phát, đăng nhập hoặc gửi báo lỗi.
 
-Mở index.html trực tiếp, hoặc chạy node serve.cjs rồi mở http://127.0.0.1:4173/. Không cần cài thư viện hay build.
+Chạy local: `node serve.cjs`, mở http://localhost:4173. Có thể mở trực tiếp index.html.
 
-Tìm kiếm, lọc nhanh, xem tất cả, chi tiết phim và lưu phim hoạt động trong bản demo. Trang xem phim dùng giao diện đã có, chưa kết nối nguồn video. Lưu phim và bình luận được lưu trên trình duyệt.
+Mã đang chạy: index.html, comparison.js, comparison.css, assets/comparison/.
+Ảnh phim/quảng cáo và danh mục mẫu lấy từ bộ tham chiếu RapDemMovie được cung cấp trong yêu cầu; ảnh khung phim Sài Gòn từ mockup đính kèm. Những file v18 cũ được giữ để tham khảo, không được nạp vào trang mới.
 
-Trang chủ nằm trong v18.js, v18.css và v18-data.js. Các trang khác dùng app.js, styles.css và data.js. Khi đưa lên GitHub Pages, xuất bản nhánh main từ thư mục gốc.
+Bản thiết kế gốc của chủ dự án: https://bizzy2310.github.io/Web_phim/
